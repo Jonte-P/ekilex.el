@@ -1,1 +1,1 @@
-# ekilex.el
+# ekilex.el – Ekilex integration for Emacs
